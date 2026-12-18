@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=Qutaq Settings
+Name[ru]=Настройки Qutaq
+Name[uk]=Налаштування Qutaq
+GenericName=Settings Center
+GenericName[ru]=Центр настроек
+GenericName[uk]=Центр налаштувань
+Comment=Configure Qutaq Desktop
+Comment[ru]=Настройка рабочего стола Qutaq
+Comment[uk]=Налаштування стільниці Qutaq
+Exec=qutaq-settings
+TryExec=qutaq-settings
+Icon=preferences-system
+Terminal=false
+StartupNotify=true
+Categories=Settings;DesktopSettings;

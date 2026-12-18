@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qutaq-settings"
+version = "0.1.0"
+description = "Settings center for Qutaq Desktop"
+requires-python = ">=3.10"
+dependencies = [
+    "PyQt6>=6.4",
+]
+
+[project.scripts]
+qutaq-settings = "settings:main"
+
+[project.urls]
+Homepage = "https://github.com/Qutaq-Linux/qutaq-settings"
+Repository = "https://github.com/Qutaq-Linux/qutaq-settings"
+
+[tool.setuptools]
+py-modules = ["settings"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["qutaq-settings.desktop"]
+"share/qutaq-settings/translations" = ["translations/*.qm"]
